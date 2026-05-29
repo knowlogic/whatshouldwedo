@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What Should We Do? NYC</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <p class="eyebrow">Inspired by daily city curators</p>
+      <h1>What Should We Do? <span>NYC</span></h1>
+      <p class="subtitle">Fresh events, shows, pop-ups, and things to do — updated daily.</p>
+    </header>
+
+    <main>
+      <section class="controls">
+        <input id="search" type="search" placeholder="Search events, tags, or neighborhoods" />
+        <select id="borough">
+          <option value="all">All boroughs</option>
+          <option>Manhattan</option>
+          <option>Brooklyn</option>
+          <option>Queens</option>
+          <option>Bronx</option>
+          <option>Staten Island</option>
+          <option>Citywide</option>
+        </select>
+        <select id="price">
+          <option value="all">Any price</option>
+          <option value="Free">Free</option>
+          <option value="Unknown">Unknown</option>
+        </select>
+      </section>
+
+      <section>
+        <div id="meta"></div>
+        <div id="events" class="grid"></div>
+      </section>
+    </main>
+
+    <template id="event-template">
+      <article class="card">
+        <div class="badges"></div>
+        <h2></h2>
+        <p class="desc"></p>
+        <div class="footer">
+          <span class="source"></span>
+          <a target="_blank" rel="noopener noreferrer">Read more →</a>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>
